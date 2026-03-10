@@ -1,0 +1,14 @@
+cycler
+kiwisolver
+matplotlib  
+numpy
+opencv-python
+Pillow
+pyparsing
+python-dateutil
+scipy
+six
+torch
+torchvision
+tqdm
+typing-extensions
